@@ -28,6 +28,8 @@ This page displays the diary of the day for authorized users. The diaries hold a
 * `POST/diary/id `
 * `DELETE/diary/id `
 
+## /report
+
 ### Reports
 This page displays the reports of an authorized user's progress. 
 

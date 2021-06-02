@@ -1,1 +1,1 @@
-![DB Schema](/schema.png)
+![DB Schema](public/schema.png)

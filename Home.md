@@ -16,4 +16,4 @@ Routes that return an HTML page that the user can interact with
 
 [Frontend Routes]: ./front-end-routes
 [Database Schema]: ./DB-Schema
-[MVP Features List: ./MVP-Features-List
+[MVP Features List]: ./MVP-Features-List

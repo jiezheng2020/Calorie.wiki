@@ -13,6 +13,6 @@ Schema of the PostgresQL database
 List of features needed for the minimum viable product, MVP
 
 
-[Frontend Routes]: ./frontend-routes
+[Frontend Routes]: ./front-end-routes
 [Database Schema]: ./DB-Schema
 [MVP Features List: ./MVP-Features-List

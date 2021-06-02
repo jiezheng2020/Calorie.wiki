@@ -4,6 +4,10 @@ Welcome to the Calorie wiki!
 
 Routes that return an HTML page that the user can interact with
 
+## [Database Schema]
+
+Schema of the PostgresQL database
+
 ## [MVP Features List]
 
 List of features needed for the minimum viable product, MVP
@@ -11,3 +15,4 @@ List of features needed for the minimum viable product, MVP
 
 [Frontend Routes]: ./frontend-routes
 [DB Schema]: ./DB-Schema
+[MVP Features List: ./MVP-Features-List

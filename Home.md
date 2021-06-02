@@ -14,5 +14,5 @@ List of features needed for the minimum viable product, MVP
 
 
 [Frontend Routes]: ./frontend-routes
-[DB Schema]: ./DB-Schema
+[Database Schema]: ./DB-Schema
 [MVP Features List: ./MVP-Features-List

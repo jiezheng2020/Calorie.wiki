@@ -4,7 +4,7 @@
 * Users can't use the site's features without logging in.
 
 # Diaries
-* Authorized users can create, view, edit, and delete diary entries.
+* Authorized users can create, view, and edit diary entries.
 * Diaries hold a collection of food and exercise entries.
 
 # Food Entries

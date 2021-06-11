@@ -19,7 +19,7 @@
 * Authorized users upon signup can set their metrics, which will determine their daily caloric goals.
 * Authorized users can create, view, edit, and their goal in the User Profile page at login.
 
-# Progress Tracker
+# Progress Tracker (Reports)
 * Authorized users have access to graphs which will display their overall weight loss/gain by dates.
 * Authorized users have access to a calendar which will mark each days of the month as positive, negative, or null net calories.
 

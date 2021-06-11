@@ -16,8 +16,8 @@
 * Authorized users can create, view, edit, and delete custom exercise entries.
 
 # User Goals
-* Authorized users upon login can set their metrics, which will determine their daily caloric goals.
-* Authorized users can create, view, edit, and delete their goal in the User Profile.
+* Authorized users upon signup can set their metrics, which will determine their daily caloric goals.
+* Authorized users can create, view, edit, and their goal in the User Profile page at login.
 
 # Progress Tracker
 * Authorized users have access to graphs which will display their overall weight loss/gain by dates.
